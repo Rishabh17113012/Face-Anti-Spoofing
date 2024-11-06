@@ -1,6 +1,0 @@
-opencv-python-headless
-dlib
-numpy
-mediapipe
-scikit-image
-gradio
